@@ -1,0 +1,6 @@
+{
+  "name": "MarketTerminal",
+  "description": "Real-time financial market intelligence, global indices, stock movers, crypto trends, economic calendar, and global indicator heatmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
